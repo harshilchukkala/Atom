@@ -64,9 +64,9 @@ Vector3 Getpoint(int n,int l,int m,float rad) {
 int main() {
 
     int NO_OF_POINTS = 100000;
-    int n = 3;
-    int l = 1;
-    int m = -1;
+    int n = 4;
+    int l = 2;
+    int m = 1;
     float rad = 50;
 
     InitWindow(800,600,"3D Quantum Atom");
